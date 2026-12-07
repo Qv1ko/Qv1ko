@@ -12,7 +12,7 @@
 
   <h3 align="center">📚 Learning 📚</h3>
   
-  ![Learning](https://skillicons.dev/icons?i=dotnet,githubactions)
+  ![Learning](https://skillicons.dev/icons?i=githubactions,rust)
   
   <h3 align="center">📊 GitHub Statistics 📊</h3>
   
